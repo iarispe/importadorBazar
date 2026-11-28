@@ -81,139 +81,131 @@
 
     <!--------------------- CUERPO PRINCIPAL --------------------->
     <main>
-        <section>
-            <h1>Preguntas frecuentes</h1>
-        </section>
+        <div class="container py-4 py-md-5">
+            <div class="row justify-content-center">
+                <div class="col-12 col-lg-10">
+                    <h1 class="h1 fw-bold mb-4 mb-md-5">Preguntas frecuentes</h1>
 
-        <section>
-            <div>
-                <h2>PAGOS</h2>
-            </div>
-            <div>
-                <details>
-                    <summary>¿Qué formas de pago están disponibles?</summary>
-                    <div>
-                        <p>Podés pagar con transferencia bancaria, tarjeta de débito o tarjeta de crédito.</p>
-                        <p>La transferencia tiene un 30% de descuento sobre el precio de lista.</p>
-                    </div>
-                </details>
-
-                <details>
-                    <summary>Si pago por transferencia, ¿qué tengo que tener en cuenta?</summary>
-                    <div>
-                        <div>
-                            <p><strong>Importante:</strong> el pedido se cancelará automáticamente si no se recibe el pago dentro de las 24 horas de generada la orden.</p>
-                        </div>
-                        <p>Para que el pago sea procesado correctamente, tené en cuenta lo siguiente:</p>
-                        <ul>
-                            <li>• Transferí desde una cuenta bancaria a tu nombre.</li>
-                            <li>• Transferí el monto exacto de la orden.</li>
-                            <li>• No fracciones el pago en varias transferencias.</li>
-                            <li>• Realizá la transferencia dentro de las 24 hs desde que generás la orden.</li>
-                        </ul>
-                        <p>Si el pago no cumple estas condiciones, el monto será devuelto automáticamente a tu cuenta.</p>
-                    </div>
-                </details>
-
-                <details>
-                    <summary>¿Puedo pagar en cuotas?</summary>
-                    <div>
-                        <p>Sí. Las opciones de financiación varían según el momento y las promociones activas. Podés ver las cuotas disponibles directamente en el checkout al momento de pagar.</p>
-                    </div>
-                </details>
-            </div>
-        </section>
+                    <section class="mb-5">
+                        <h2 class="h5 fw-bold text-uppercase border-bottom pb-2 mb-3">PAGOS</h2>
         
-        <section>
-            <div>
-                <h2>ENVIOS</h2>
+                        <details class="border rounded-3 bg-white shadow-sm mb-3 overflow-hidden">
+                            <summary class="d-block fw-semibold p-2 p-md-3">¿Qué formas de pago están disponibles?</summary>
+                            <div class="px-3 py-3 border-top lh-lg">
+                                <p>Podés pagar con transferencia bancaria, tarjeta de débito o tarjeta de crédito.</p>
+                                <p>La transferencia tiene un 30% de descuento sobre el precio de lista.</p>
+                            </div>
+                        </details>
+
+                        <details class="border rounded-3 bg-white shadow-sm mb-3 overflow-hidden">
+                            <summary class="d-block fw-semibold p-2 p-md-3">Si pago por transferencia, ¿qué tengo que tener en cuenta?</summary>
+                            <div class="px-3 py-3 border-top lh-lg">
+                                <div class="alert alert-warning">
+                                    <p><strong>Importante:</strong> el pedido se cancelará automáticamente si no se recibe el pago dentro de las 24 horas de generada la orden.</p>
+                                </div>
+                                <p>Para que el pago sea procesado correctamente, tené en cuenta lo siguiente:</p>
+                                <ul class="ps-3 ps-md-4 mb-2">
+                                    <li>• Transferí desde una cuenta bancaria a tu nombre.</li>
+                                    <li>• Transferí el monto exacto de la orden.</li>
+                                    <li>• No fracciones el pago en varias transferencias.</li>
+                                    <li>• Realizá la transferencia dentro de las 24 hs desde que generás la orden.</li>
+                                </ul>
+                                <p>Si el pago no cumple estas condiciones, el monto será devuelto automáticamente a tu cuenta.</p>
+                            </div>
+                        </details>
+
+                        <details class="border rounded-3 bg-white shadow-sm mb-3 overflow-hidden">
+                            <summary class="d-block fw-semibold p-2 p-md-3">¿Puedo pagar en cuotas?</summary>
+                            <div class="px-3 py-3 border-top lh-lg">
+                                <p>Sí. Las opciones de financiación varían según el momento y las promociones activas. Podés ver las cuotas disponibles directamente en el checkout al momento de pagar.</p>
+                            </div>
+                        </details>
+                    </section>
+                    
+                    <section class="mb-5">
+                        <h2 class="h5 fw-bold text-uppercase border-bottom pb-2 mb-3">ENVIOS</h2>
+                        
+                        <details class="border rounded-3 bg-white shadow-sm mb-3 overflow-hidden">
+                            <summary class="d-block fw-semibold p-2 p-md-3">¿Cuánto cuesta el envío?</summary>
+                            <div class="px-3 py-3 border-top lh-lg">
+                                <p>El costo de envío se calcula en función del total de la compra y tu ubicación. Podés verlo exactamente en el checkout, antes de confirmar el pago, ingresando tu código postal.</p>
+                            </div>
+                        </details>
+
+                        <details class="border rounded-3 bg-white shadow-sm mb-3 overflow-hidden">
+                            <summary class="d-block fw-semibold p-2 p-md-3">¿A dónde realizan envíos?</summary>
+                            <div class="px-3 py-3 border-top lh-lg">
+                                <p>Realizamos envíos a todo el país a través de OCA, tanto a domicilio como a sucursal.</p>
+                            </div>
+                        </details>
+
+                        <details class="border rounded-3 bg-white shadow-sm mb-3 overflow-hidden">
+                            <summary class="d-block fw-semibold p-2 p-md-3">¿Cuánto tarda en llegar mi pedido?</summary>
+                            <div class="px-3 py-3 border-top lh-lg">
+                                <p>En general, los pedidos se entregan entre 3 y 5 días hábiles después de que se despacha el paquete.</p>
+                            </div>
+                        </details>
+
+                        <details class="border rounded-3 bg-white shadow-sm mb-3 overflow-hidden">
+                            <summary class="d-block fw-semibold p-2 p-md-3">¿Puedo retirar mi pedido en el depósito?</summary>
+                            <div class="px-3 py-3 border-top lh-lg">
+                                <p>No. Por el momento solo trabajamos con envío a domicilio o retiro en sucursal de OCA.</p>
+                            </div>
+                        </details>
+                    </section>
+
+                    <section class="mb-5">
+                        <h2 class="h5 fw-bold text-uppercase border-bottom pb-2 mb-3">CAMBIOS Y DEVOLUCIONES</h2>
+                        
+                        <details class="border rounded-3 bg-white shadow-sm mb-3 overflow-hidden">
+                            <summary class="d-block fw-semibold p-2 p-md-3">¿Cuánto tiempo tengo para solicitar un cambio?</summary>
+                            <div class="px-3 py-3 border-top lh-lg">
+                                <p>Tenés hasta 10 días corridos desde que recibís tu pedido para solicitar un cambio.</p>
+                            </div>
+                        </details>
+
+                        <details class="border rounded-3 bg-white shadow-sm mb-3 overflow-hidden">
+                            <summary class="d-block fw-semibold p-2 p-md-3">¿Qué hago si el producto llega dañado o en mal estado?</summary>
+                            <div class="px-3 py-3 border-top lh-lg">
+                                <p>Escribinos a clientes@ecohogar.com.ar con:</p>
+                                <ul class="ps-3 ps-md-4 mb-2">
+                                    <li>• Tu número de orden.</li>
+                                    <li>• Una descripción del problema.</li>
+                                    <li>• Fotos del producto y del packaging si es posible.</li>
+                                </ul>
+                                <p>Te responderemos a la brevedad para encontrar la mejor solución.</p>
+                            </div>
+                        </details>
+                    </section>
+
+                    <section class="mb-5">
+                        <h2 class="h5 fw-bold text-uppercase border-bottom pb-2 mb-3">LOCAL Y OTROS CANALES</h2>
+                        
+                        <details class="border rounded-3 bg-white shadow-sm mb-3 overflow-hidden">
+                            <summary class="d-block fw-semibold p-2 p-md-3">¿Dónde está el local físico y cuál es el horario?</summary>
+                            <div class="px-3 py-3 border-top lh-lg">
+                                <p>Nos encontrás en DOT Baires Shopping, Vedia 3600, CABA</p>
+                                <p>Abrimos todos los días de 10 a 22 hs.</p>
+                            </div>
+                        </details>
+
+                        <details class="border rounded-3 bg-white shadow-sm mb-3 overflow-hidden">
+                            <summary class="d-block fw-semibold p-2 p-md-3">¿Cómo puedo saber si hay stock disponible en el local?</summary>
+                            <div class="px-3 py-3 border-top lh-lg">
+                                <p>Podés consultarnos directamente por WhatsApp al +54 9 11 5963-**** y te respondemos a la brevedad.</p>
+                            </div>
+                        </details>
+
+                        <details class="border rounded-3 bg-white shadow-sm mb-3 overflow-hidden">
+                            <summary class="d-block fw-semibold p-2 p-md-3">¿Tienen otros canales de venta además de la tienda online?</summary>
+                            <div class="px-3 py-3 border-top lh-lg">
+                                <p>Sí. También podés comprarnos a través de nuestra tienda oficial en Mercado Libre.</p>
+                            </div>
+                        </details>
+                    </section>
+                </div>
             </div>
-            <div>
-                <details>
-                    <summary>¿Cuánto cuesta el envío?</summary>
-                    <div>
-                        <p>El costo de envío se calcula en función del total de la compra y tu ubicación. Podés verlo exactamente en el checkout, antes de confirmar el pago, ingresando tu código postal.</p>
-                    </div>
-                </details>
-
-                <details>
-                    <summary>¿A dónde realizan envíos?</summary>
-                    <div>
-                        <p>Realizamos envíos a todo el país a través de OCA, tanto a domicilio como a sucursal.</p>
-                    </div>
-                </details>
-
-                <details>
-                    <summary>¿Cuánto tarda en llegar mi pedido?</summary>
-                    <div>
-                        <p>En general, los pedidos se entregan entre 3 y 5 días hábiles después de que se despacha el paquete.</p>
-                    </div>
-                </details>
-
-                <details>
-                    <summary>¿Puedo retirar mi pedido en el depósito?</summary>
-                    <div>
-                        <p>No. Por el momento solo trabajamos con envío a domicilio o retiro en sucursal de OCA.</p>
-                    </div>
-                </details>
-            </div>
-        </section>
-
-        <section>
-            <div>
-                <h2>CAMBIOS Y DEVOLUCIONES</h2>
-            </div>
-            <div>
-                <details>
-                    <summary>¿Cuánto tiempo tengo para solicitar un cambio?</summary>
-                    <div>
-                        <p>Tenés hasta 10 días corridos desde que recibís tu pedido para solicitar un cambio.</p>
-                    </div>
-                </details>
-
-                <details>
-                    <summary>¿Qué hago si el producto llega dañado o en mal estado?</summary>
-                    <div>
-                        <p>Escribinos a clientes@ecohogar.com.ar con:</p>
-                        <ul>
-                            <li>Tu número de orden.</li>
-                            <li>Una descripción del problema.</li>
-                            <li>Fotos del producto y del packaging si es posible.</li>
-                        </ul>
-                        <p>Te responderemos a la brevedad para encontrar la mejor solución.</p>
-                    </div>
-                </details>
-            </div>
-        </section>
-
-        <section>
-            <div>
-                <h2>LOCAL Y OTROS CANALES</h2>
-            </div>
-            <div>
-                <details>
-                    <summary>¿Dónde está el local físico y cuál es el horario?</summary>
-                    <div>
-                        <p>Nos encontrás en DOT Baires Shopping, Vedia 3600, CABA</p>
-                        <p>Abrimos todos los días de 10 a 22 hs.</p>
-                    </div>
-                </details>
-
-                <details>
-                    <summary>¿Cómo puedo saber si hay stock disponible en el local?</summary>
-                    <div>
-                        <p>Podés consultarnos directamente por WhatsApp al +54 9 11 5963-**** y te respondemos a la brevedad.</p>
-                    </div>
-                </details>
-
-                <details>
-                    <summary>¿Tienen otros canales de venta además de la tienda online?</summary>
-                    <div>
-                        <p>Sí. También podés comprarnos a través de nuestra tienda oficial en Mercado Libre.</p>
-                    </div>
-                </details>
-            </div>
-        </section>
+        </div>
     </main>
 
     <!--------------------- PIE DE PAGINA --------------------->
