@@ -1,0 +1,25 @@
+{
+  "name": "importadorabazar",
+  "version": "1.0.0",
+  "description": "> Tienda online moderna especializada en la comercialización y distribución de artículos de bazar, diseñada para ofrecer una experiencia de usuario fluida, atractiva y optimizada para motores de búsqueda.",
+  "main": "index.js",
+  "scripts": {
+    "sass:watch": "sass --watch ./sass/main.scss:./styles/styles.css",
+    "build": "sass ./sass/main.scss:./styles/styles.css --style=compressed --no-source-map"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/iarispe/importadorBazar.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/iarispe/importadorBazar/issues"
+  },
+  "homepage": "https://github.com/iarispe/importadorBazar#readme",
+  "devDependencies": {
+    "sass": "^1.108.2"
+  }
+}
