@@ -42,6 +42,4 @@ Puedes acceder o visualizar el proyecto de las siguientes maneras:
 
 *   **Repositorio GitHub:** [https://github.com/iarispe/importadorBazar](https://github.com/iarispe/importadorBazar)
 
-*   **GitHub Pages:** [https://iarispe.github.io/importadorBazar/index.html](https://iarispe.github.io/importadorBazar/index.html)
-
 *   **Sitio en Vercel:** [https://importador-bazar.vercel.app/index.html](https://importador-bazar.vercel.app/index.html)
