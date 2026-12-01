@@ -76,7 +76,7 @@ h3, h4, h5, h6 {
 /* ---------- ENCABEZADO ---------- */
 header{
     .navbar-brand{
-        color: $color-logo-principal;
+        color: $color-logo-contraste;
         transition: color 0.2s ease-in-out;
     }
     .desktop-nav-link{
@@ -95,14 +95,45 @@ header{
         position: relative;
         display: inline-flex;
         padding-block: 0.5rem;
-        
+        align-items: center;
+        font-weight: 500;
+
+        @media (max-width: 576px){
+            padding: 0.1rem 0.2rem;
+
+            svg{
+                width: 22px;
+                height: 22px;
+            }
+
+            &[aria-current="page"]{
+                svg{
+                    width: 26px;
+                    height: 26px;
+                }
+            }
+        }
+
+        svg{
+            flex-shrink: 0;
+            overflow: visible;
+            stroke: currentColor;
+            stroke-width: 0.4px;
+        }
+
         &[aria-current="page"]{
             color: $color-logo-principal;
+
+            svg{
+                stroke-width: 0.6px;
+            }
         }
+
         &:active, &:focus-visible{
             color: $color-logo-contraste;
         }
     }
+
     .mobile-nav-link{
         display: block;
         padding-block: 0.5rem;
@@ -110,6 +141,7 @@ header{
         &[aria-current="page"]{
             color: $color-logo-principal;
         }
+
         &:active, &:focus-visible{
             color: $color-logo-contraste;
         }
@@ -181,6 +213,26 @@ nav ul li a.current {
 
 
 /* ---------- PIE DE PAGINA ---------- */
+footer{
+    background-color: $color-fondo-contraste;
+    color: $color-texto-blanco;
+    a{
+        color: $color-texto-blanco;
+
+        &[aria-current="page"]{
+            color: $color-logo-principal;
+        }
+
+        &:active, &:focus-visible{
+            color: $color-logo-contraste;
+        }
+    }
+
+    .border-top.text-secondary{
+        border-top-color: currentColor !important;
+    }
+}
+
 /*
 footer {
     display: flex;
