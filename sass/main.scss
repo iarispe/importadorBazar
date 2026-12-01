@@ -76,7 +76,7 @@ h3, h4, h5, h6 {
 /* ---------- ENCABEZADO ---------- */
 header{
     .navbar-brand{
-        color: $color-logo-principal;
+        color: $color-logo-contraste;
         transition: color 0.2s ease-in-out;
     }
     .desktop-nav-link{
@@ -213,6 +213,26 @@ nav ul li a.current {
 
 
 /* ---------- PIE DE PAGINA ---------- */
+footer{
+    background-color: $color-fondo-contraste;
+    color: $color-texto-blanco;
+    a{
+        color: $color-texto-blanco;
+
+        &[aria-current="page"]{
+            color: $color-logo-principal;
+        }
+
+        &:active, &:focus-visible{
+            color: $color-logo-contraste;
+        }
+    }
+
+    .border-top.text-secondary{
+        border-top-color: currentColor !important;
+    }
+}
+
 /*
 footer {
     display: flex;
