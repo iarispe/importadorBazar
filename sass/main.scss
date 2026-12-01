@@ -6,36 +6,34 @@
 }
 
 /* ---------- VARIABLES GLOBALES ---------- */
-:root {
-    --color-logo-principal: #C0DD17;
-    --color-logo-secundario: #DBFF43;
-    --color-logo-contraste: #025237;
-    --color-logo-alternativo: #A0BBB2;
-    --color-fondo-principal: #F9F9F9;
-    --color-fondo-secundario: #E8E8E8;
-    --color-fondo-contraste: #1C1C1C;
-    --color-texto-blanco: #FFFFFF;
-    --color-texto-negro: #000000;
-    --fuente-principal: "Poppins", sans-serif;
-    --titulos-principales: 2.5rem;
-    --titulos-secundarios: 1.8rem;
-    --titulos-chicos: 1.2rem;
-    --parrafo-principal: 1rem;
-}
+$color-logo-principal: #C0DD17;
+$color-logo-secundario: #DBFF43;
+$color-logo-contraste: #025237;
+$color-logo-alternativo: #A0BBB2;
+$color-fondo-principal: #F9F9F9;
+$color-fondo-secundario: #E8E8E8;
+$color-fondo-contraste: #1C1C1C;
+$color-texto-blanco: #FFFFFF;
+$color-texto-negro: #000000;
+$fuente-principal: "Poppins", sans-serif;
+$titulos-principales: 2.5rem;
+$titulos-secundarios: 1.8rem;
+$titulos-chicos: 1.2rem;
+$parrafo-principal: 1rem;
 
 /* ---------- ESTILOS GENERALES ---------- */
 body {
     font-family: "Poppins", sans-serif;
-    font-size: var(--parrafo-principal);
+    font-size: $parrafo-principal;
     font-style: normal;
     font-weight: normal;
     line-height: 1.6;
-    color: var(--color-texto-negro);
-    background-color: var(--color-fondo-principal);
+    color: $color-texto-negro;
+    background-color: $color-fondo-principal;
     overflow-x: hidden;
 }
 
-li {
+li, ol {
     list-style-type: none;
 }
 
@@ -44,7 +42,8 @@ a {
     color: inherit;
 
     &:hover {
-        color: var(--color-logo-principal);
+        color: $color-logo-principal;
+        transition: color 0.2s ease-in-out;
     }
 }
 
@@ -60,21 +59,63 @@ img, picture, video, canvas, svg {
 }
 
 h1 {
-    color: var(--color-texto-negro);
-    font-size: var(--titulos-principales);
+    color: $color-texto-negro;
+    font-size: $titulos-principales;
 }
 
 h2 {
-    color: var(--color-texto-negro);
-    font-size: var(--titulos-secundarios);
+    color: $color-texto-negro;
+    font-size: $titulos-secundarios;
 }
 
 h3, h4, h5, h6 {
-    color: var(--color-texto-negro);
-    font-size: var(--titulos-chicos);
+    color: $color-texto-negro;
+    font-size: $titulos-chicos;
 }
 
 /* ---------- ENCABEZADO ---------- */
+header{
+    .navbar-brand{
+        color: $color-logo-principal;
+        transition: color 0.2s ease-in-out;
+    }
+    .desktop-nav-link{
+        position: relative;
+        display: inline-flex;
+        padding-block: 0.5rem;
+
+        &[aria-current="page"]{
+            color: $color-logo-principal;
+        }
+        &:active, &:focus-visible{
+            color: $color-logo-contraste;
+        }
+    }
+    .action-nav-link{
+        position: relative;
+        display: inline-flex;
+        padding-block: 0.5rem;
+        
+        &[aria-current="page"]{
+            color: $color-logo-principal;
+        }
+        &:active, &:focus-visible{
+            color: $color-logo-contraste;
+        }
+    }
+    .mobile-nav-link{
+        display: block;
+        padding-block: 0.5rem;
+
+        &[aria-current="page"]{
+            color: $color-logo-principal;
+        }
+        &:active, &:focus-visible{
+            color: $color-logo-contraste;
+        }
+    }
+}
+
 /*
 header {
     display: flex;
@@ -121,7 +162,7 @@ nav ul li a::after {
     left: 50%;
     width: 0;
     height: 3px;
-    background-color: var(--color-logo-principal);
+    background-color: $color-logo-principal;
     transition: width 0.3s ease, left 0.3s ease;
 }
 
@@ -132,7 +173,7 @@ nav ul li a.current::after {
 }
 
 nav ul li a.current {
-    color: var(--color-logo-principal);
+    color: $color-logo-principal;
 }
 */
 
@@ -146,8 +187,8 @@ footer {
     flex-wrap: wrap;
     justify-content: space-between;
     align-items: baseline;
-    background-color: var(--color-fondo-contraste);
-    color: var(--color-texto-blanco);
+    background-color: $color-fondo-contraste;
+    color: $color-texto-blanco;
 }
 
 footer > div {
@@ -165,7 +206,7 @@ footer div:not(.sec-derechos-footer) {
 }
 
 footer h4 {
-    color: var(--color-logo-principal);
+    color: $color-logo-principal;
     padding-bottom: 0.5rem;
 }
 
