@@ -1,0 +1,58 @@
+@use './variables' as var;
+
+*, *::before, *::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: var.$fuente-principal;
+    font-size: var.$parrafo-principal;
+    font-style: normal;
+    font-weight: normal;
+    line-height: 1.6;
+    color: var.$color-texto-negro;
+    background-color: var.$color-fondo-principal;
+    overflow-x: hidden;
+}
+
+body, h1, h2, h3, h4, h5, h6, p, ul, ol, li {
+    margin: 0;
+    padding: 0;
+}
+
+li, ol {
+    list-style-type: none;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+
+    &:hover {
+        color: var.$color-logo-principal;
+        transition: color 0.2s ease-in-out;
+    }
+}
+
+img, picture, video, canvas, svg {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+h1 {
+    color: var.$color-texto-negro;
+    font-size: var.$titulos-principales;
+}
+
+h2 {
+    color: var.$color-texto-negro;
+    font-size: var.$titulos-secundarios;
+}
+
+h3, h4, h5, h6 {
+    color: var.$color-texto-negro;
+    font-size: var.$titulos-chicos;
+}
