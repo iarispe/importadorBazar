@@ -12,6 +12,9 @@
     <!-- Estilos de Bootstrap -->
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
 
+    <!-- Estilos de AOS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
     <!-- Mi hoja de estilos -->
     <link rel="stylesheet" href="../styles/styles.css">
 
@@ -86,13 +89,13 @@
     <!--------------------- CUERPO PRINCIPAL --------------------->
     <main>
         <section class="container my-5">
-            <div class="mb-4">
+            <div data-aos="fade-up" data-aos-anchor-placement="center-bottom" class="mb-4">
                 <h1 class="h1 fw-bold">Catalogo de Productos</h1>
                 <p class="text-muted">Explora nuestra seleccion completa para tu hogar</p>
             </div>
             
             <div class="row g-4 align-items-start">
-                <aside class="col-lg-3" aria-label="Filtros del catalogo">
+                <aside data-aos="fade-up" data-aos-anchor-placement="center-bottom" class="col-lg-3" aria-label="Filtros del catalogo">
                     <div class="card border-0 shadow-sm p-3 p-md-4">
                         <h2 class="h5 fw-bold mb-3">Categorias</h2>
                         <ul class="list-group list-group-flush mb-4">
@@ -105,6 +108,7 @@
                                     <li><span>Utensilios de Cocina</span></li>
                                 </ul>
                             </li>
+
                             <li class="list-group-item px-0">
                                 <p class="fw-semibold mb-0 d-flex justify-content-between" data-bs-toggle="collapse" data-bs-target="#filtroDeco" role="button"><span>Decoracion</span><span>&#9662;</span></p>
                                 <ul class="collapse ps-3 mt-1" id="filtroDeco">
@@ -114,6 +118,7 @@
                                     <li><span>Cuadros y Adornos</span></li>
                                 </ul>
                             </li>
+
                             <li class="list-group-item px-0">
                                 <p class="fw-semibold mb-0 d-flex justify-content-between" data-bs-toggle="collapse" data-bs-target="#filtroRegaleria" role="button"><span>Regaleria</span><span>&#9662;</span></p>
                                 <ul class="collapse ps-3 mt-1" id="filtroRegaleria">
@@ -138,7 +143,7 @@
                 </aside>
 
                 <section class="col-lg-9" aria-labelledby="tituloProductos">
-                    <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3 mb-4">
+                    <div data-aos="fade-up" data-aos-anchor-placement="center-bottom" class="d-flex flex-column flex-md-row justify-content-between align-items-md-center gap-3 mb-4">
                         <h2 class="h5 fw-bold mb-0">Productos</h2>
 
                         <form class="d-flex flex-column flex-sm-row gap-2" role="search">
@@ -156,7 +161,7 @@
                     </div>
 
                     <div class="row row-cols-2 row-cols-md-2 row-cols-lg-3 g-3">
-                        <div class="col">
+                        <div data-aos="fade-up" data-aos-anchor-placement="center-bottom" class="col">
                             <article class="card h-100 shadow-sm border-0">
                                 <img src="../assets/images/products/taza-ceramica-grabado-coffe.jpg" class="card-img-top" alt="Taza de cerámica beige con la palabra Coffe grabada en relieve, apoyada sobre una superficie de madera.">
                                 <div class="card-body d-flex flex-column">
@@ -168,7 +173,7 @@
                             </article>
                         </div>
 
-                        <div class="col">
+                        <div data-aos="fade-up" data-aos-anchor-placement="center-bottom" class="col">
                             <article class="card h-100 shadow-sm border-0">
                                 <img src="../assets/images/products/plato-porcelana-blanca-circular.jpg" class="card-img-top" alt="Plato playo de porcelana blanca circularPlato circular de porcelana blanca con diseño texturizado en relieve de líneas geométricas entrelazadas.">
                                 <div class="card-body d-flex flex-column">
@@ -180,7 +185,7 @@
                             </article>
                         </div>
 
-                        <div class="col">
+                        <div data-aos="fade-up" data-aos-anchor-placement="center-bottom" class="col">
                             <article class="card h-100 shadow-sm border-0">
                                 <img src="../assets/images/products/set-de-ollas-acero-inoxidable-3-piezas.jpg" class="card-img-top" alt="Set de ollas y cacerolas de acero inoxidable con textura geométrica grabada y tapas metálicas.">
                                 <div class="card-body d-flex flex-column">
@@ -192,7 +197,7 @@
                             </article>
                         </div>
 
-                        <div class="col">
+                        <div data-aos="fade-up" data-aos-anchor-placement="center-bottom" class="col">
                             <article class="card h-100 shadow-sm border-0">
                                 <img src="../assets/images/products/set-cucharitas-doradas-hojas.jpg" class="card-img-top" alt="Set de 6 cucharitas doradas con detalle de forma de hojas en el mango en un fondo blanco.">
                                 <div class="card-body d-flex flex-column">
@@ -204,7 +209,7 @@
                             </article>
                         </div>
 
-                        <div class="col">
+                        <div data-aos="fade-up" data-aos-anchor-placement="center-bottom" class="col">
                             <article class="card h-100 shadow-sm border-0">
                                 <img src="../assets/images/products/florero-ceramica-mate-forma-o.jpg" class="card-img-top" alt="Florero decorativo de cerámica acabado mate con forma de O">
                                 <div class="card-body d-flex flex-column">
@@ -216,7 +221,7 @@
                             </article>
                         </div>
 
-                        <div class="col">
+                        <div data-aos="fade-up" data-aos-anchor-placement="center-bottom" class="col">
                             <article class="card h-100 shadow-sm border-0">
                                 <img src="../assets/images/products/espejo-circular-60cm-ondas.jpg" class="card-img-top" alt="Espejo circular de 60cm de diamentro borde ondulado">
                                 <div class="card-body d-flex flex-column">
@@ -284,8 +289,11 @@
 
     <!-- Funcionalidades de Bootstrap -->
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
-    <script>
-        document.getElementById('year').textContent = new Date().getFullYear();
-    </script>
+    
+    <!-- Funcionalidades de AOS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>AOS.init();</script>
+
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
 </body>
 </html>
