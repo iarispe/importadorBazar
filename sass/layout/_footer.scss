@@ -1,0 +1,22 @@
+@use '../base/variables' as var;
+
+footer {
+    background-color: var.$color-fondo-contraste;
+    color: var.$color-texto-blanco;
+
+    a {
+        color: var.$color-texto-blanco;
+
+        &[aria-current="page"] {
+            color: var.$color-logo-principal;
+        }
+
+        &:active, &:focus-visible {
+            color: var.$color-logo-contraste;
+        }
+    }
+
+    .border-top.text-secondary {
+        border-top-color: currentColor !important;
+    }
+}

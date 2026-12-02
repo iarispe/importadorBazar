@@ -1,0 +1,32 @@
+@use '../base/variables' as var;
+
+@mixin mobile-width {
+    @media (max-width: #{var.$bp-mobile-max}) {
+        @content;
+    }
+}
+@mixin tablet-width {
+    @media (max-width: #{var.$bp-tablet-max}){
+        @content;
+    }
+}
+@mixin desktop-lg-width {
+    @media (max-width: #{var.$bp-desktop-lg-max}){
+        @content;
+    }
+}
+@mixin desktop-xl-width {
+    @media (max-width: #{var.$bp-desktop-xl-max}){
+        @content;
+    }
+}
+
+@mixin link-states {
+    &[aria-current="page"] {
+        color: var.$color-logo-principal;
+    }
+
+    &:active, &:focus-visible {
+        color: var.$color-logo-contraste;
+    }
+}
