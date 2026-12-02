@@ -99,17 +99,21 @@ header{
         font-weight: 500;
 
         @media (max-width: 576px){
-            padding: 0.1rem 0.2rem;
+            padding: 0.1rem;
+
+            &[href$="login.html"]{
+                margin-right: 0.5rem;
+            }
 
             svg{
-                width: 22px;
-                height: 22px;
+                width: 24px;
+                height: 24px;
             }
 
             &[aria-current="page"]{
                 svg{
-                    width: 26px;
-                    height: 26px;
+                    width: 28px;
+                    height: 28px;
                 }
             }
         }
